@@ -1,0 +1,1095 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
+  <title>Farid Sabry | فريد صبري — Digital Identity &amp; Portfolio Card</title>
+  <meta name="description" content="Farid Sabry (فريد صبري) — Programmer, Technology Enthusiast, Artificial Intelligence Learner, Creative Thinker, and Digital Innovator. Building Ideas. Exploring Technology. Creating the Future." />
+  <meta name="theme-color" content="#03050a" />
+
+  <!-- Google Fonts: Outfit & Space Grotesk (EN), Cairo (AR), JetBrains Mono (Code/AI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            outfit: ['Outfit', 'sans-serif'],
+            space: ['Space Grotesk', 'sans-serif'],
+            cairo: ['Cairo', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            void: '#03050a',
+            navydeep: '#080d1a',
+            electric: '#2563eb',
+            violetglow: '#7c3aed',
+            cyanglow: '#06b6d4',
+          },
+          animation: {
+            'float-slow': 'floatSlow 7s ease-in-out infinite',
+            'float-reverse': 'floatReverse 8s ease-in-out infinite',
+            'pulse-aura': 'pulseAura 4s ease-in-out infinite',
+            'spin-slow': 'spin 24s linear infinite',
+            'spin-reverse': 'spinReverse 32s linear infinite',
+            'scan-beam': 'scanBeam 4.2s cubic-bezier(0.4, 0, 0.2, 1) infinite',
+            'gradient-shift': 'gradientShift 5s ease infinite',
+            'sheen-sweep': 'sheenSweep 5s ease-in-out infinite',
+            'node-beat': 'nodeBeat 2.4s ease-in-out infinite',
+          },
+          keyframes: {
+            floatSlow: {
+              '0%, 100%': { transform: 'translate3d(0, 0px, 0) rotate(0deg)' },
+              '50%': { transform: 'translate3d(0, -14px, 0) rotate(1.1deg)' },
+            },
+            floatReverse: {
+              '0%, 100%': { transform: 'translate3d(0, 0px, 0)' },
+              '50%': { transform: 'translate3d(0, 12px, 0)' },
+            },
+            pulseAura: {
+              '0%, 100%': { opacity: '0.45', transform: 'scale(1)' },
+              '50%': { opacity: '0.9', transform: 'scale(1.07)' },
+            },
+            spinReverse: {
+              '0%': { transform: 'rotate(360deg)' },
+              '100%': { transform: 'rotate(0deg)' },
+            },
+            scanBeam: {
+              '0%': { transform: 'translateY(-120%)' },
+              '100%': { transform: 'translateY(440%)' },
+            },
+            gradientShift: {
+              '0%, 100%': { backgroundPosition: '0% 50%' },
+              '50%': { backgroundPosition: '100% 50%' },
+            },
+            sheenSweep: {
+              '0%, 100%': { transform: 'translateX(-160%) skewX(-22deg)' },
+              '45%, 55%': { transform: 'translateX(160%) skewX(-22deg)' },
+            },
+            nodeBeat: {
+              '0%, 100%': { transform: 'scale(0.9)', opacity: '0.6' },
+              '50%': { transform: 'scale(1.2)', opacity: '1' },
+            },
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* =========================================================================
+       FUTURISTIC PERSONAL BRANDING TOKENS & CROSS-DEVICE FLUIDITY
+       ========================================================================= */
+    :root {
+      --bg-void: #03050a;
+      --bg-navy: #080d1a;
+      --blue-electric: #2563eb;
+      --violet-accent: #7c3aed;
+      --cyan-light: #06b6d4;
+      --safe-top: env(safe-area-inset-top, 0px);
+      --safe-bottom: env(safe-area-inset-bottom, 0px);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      max-width: 100%;
+      overflow-x: hidden;
+      background-color: var(--bg-void);
+      color: #f8fafc;
+      font-family: 'Outfit', sans-serif;
+      -webkit-tap-highlight-color: transparent;
+      padding-top: var(--safe-top);
+      padding-bottom: var(--safe-bottom);
+    }
+
+    /* Deep Space Tech Grid & Radial Cinematic Lighting */
+    .cyber-grid-bg {
+      background-image:
+        radial-gradient(circle at 50% 10%, rgba(37, 99, 235, 0.22) 0%, transparent 52%),
+        radial-gradient(circle at 82% 42%, rgba(124, 58, 237, 0.16) 0%, transparent 48%),
+        radial-gradient(circle at 18% 68%, rgba(6, 182, 212, 0.12) 0%, transparent 45%),
+        linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 100% 100%, 44px 44px, 44px 44px;
+    }
+
+    /* Fluid Responsive Typography */
+    .fluid-name-en {
+      font-size: clamp(2rem, 5.2vw, 3.75rem);
+      line-height: 1.08;
+    }
+
+    .fluid-name-ar {
+      font-size: clamp(1.25rem, 2.8vw, 1.95rem);
+      line-height: 1.3;
+    }
+
+    .fluid-tagline {
+      font-size: clamp(1.35rem, 3.3vw, 2.25rem);
+      line-height: 1.25;
+    }
+
+    /* Electric Cyber Text Gradients */
+    .text-cyber-title {
+      background: linear-gradient(135deg, #ffffff 0%, #dbeafe 35%, #67e8f9 68%, #c4b5fd 100%);
+      background-size: 200% auto;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: gradientShift 6s ease-in-out infinite;
+    }
+
+    .text-electric-accent {
+      background: linear-gradient(135deg, #38bdf8 0%, #3b82f6 48%, #a855f7 100%);
+      background-size: 200% auto;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: gradientShift 4.5s ease-in-out infinite;
+    }
+
+    /* Animated Iridescent Border */
+    .holo-border {
+      position: relative;
+    }
+    .holo-border::after {
+      content: '';
+      position: absolute;
+      inset: -1px;
+      border-radius: inherit;
+      padding: 1px;
+      background: linear-gradient(130deg, rgba(6, 182, 212, 0.65), rgba(37, 99, 235, 0.35), rgba(124, 58, 237, 0.7), rgba(6, 182, 212, 0.55));
+      background-size: 300% 300%;
+      animation: gradientShift 5s ease infinite;
+      -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+      -webkit-mask-composite: xor;
+      mask-composite: exclude;
+      pointer-events: none;
+    }
+
+    /* Glassmorphism Surface */
+    .glass-surface {
+      background: linear-gradient(145deg, rgba(13, 19, 36, 0.74) 0%, rgba(5, 8, 17, 0.88) 100%);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      box-shadow: 0 22px 50px -15px rgba(0, 0, 0, 0.85), inset 0 1px 0 rgba(255, 255, 255, 0.09);
+    }
+
+    /* Interactive Magnetic Social Tab */
+    .social-card {
+      --mouse-x: 50%;
+      --mouse-y: 50%;
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(145deg, rgba(14, 21, 39, 0.78) 0%, rgba(6, 9, 19, 0.92) 100%);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      box-shadow: 0 12px 30px -10px rgba(0, 0, 0, 0.8), inset 0 1px 0 rgba(255, 255, 255, 0.07);
+      will-change: transform;
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+                  border-color 0.28s ease,
+                  box-shadow 0.28s ease;
+    }
+
+    /* Cursor / Touch Radial Cyan-Violet Spotlight */
+    .social-card::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(
+        260px circle at var(--mouse-x) var(--mouse-y),
+        rgba(6, 182, 212, 0.22),
+        rgba(124, 58, 237, 0.1) 45%,
+        transparent 75%
+      );
+      opacity: 0;
+      transition: opacity 0.3s ease;
+      pointer-events: none;
+    }
+
+    .social-card:hover::after,
+    .social-card:active::after {
+      opacity: 1;
+    }
+
+    /* Light Sweep Across Tab */
+    .social-card::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(105deg, transparent 20%, rgba(255, 255, 255, 0.09) 50%, transparent 80%);
+      transform: translateX(-125%);
+      transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+      pointer-events: none;
+    }
+
+    .social-card:hover::before {
+      transform: translateX(125%);
+    }
+
+    .social-card:hover {
+      border-color: rgba(6, 182, 212, 0.6);
+      box-shadow: 0 18px 40px -10px rgba(37, 99, 235, 0.35),
+                  0 0 24px rgba(6, 182, 212, 0.18),
+                  inset 0 1px 0 rgba(255, 255, 255, 0.16);
+    }
+
+    .social-card:active {
+      transform: scale(0.985) !important;
+    }
+
+    /* Portrait Watermark Soft Radial Fade Mask */
+    .portrait-watermark-mask {
+      -webkit-mask-image: radial-gradient(ellipse 68% 72% at 55% 44%, #000 32%, rgba(0, 0, 0, 0.45) 62%, transparent 88%);
+      mask-image: radial-gradient(ellipse 68% 72% at 55% 44%, #000 32%, rgba(0, 0, 0, 0.45) 62%, transparent 88%);
+    }
+
+    /* Animated SVG Neural Data Pulse */
+    .energy-trace {
+      stroke-dasharray: 22 140;
+      animation: traceFlow 4s linear infinite;
+    }
+    @keyframes traceFlow {
+      0% { stroke-dashoffset: 324; }
+      100% { stroke-dashoffset: 0; }
+    }
+
+    /* Immediate Fluid Entrance Animation (Zero Blocking Intro) */
+    .instant-reveal {
+      animation: instantFadeSlide 0.75s cubic-bezier(0.16, 1, 0.3, 1) both;
+    }
+
+    @keyframes instantFadeSlide {
+      from {
+        opacity: 0;
+        transform: translate3d(0, 18px, 0) scale(0.985);
+      }
+      to {
+        opacity: 1;
+        transform: translate3d(0, 0, 0) scale(1);
+      }
+    }
+
+    /* Interactive Ripple Burst on Tap/Click */
+    .cyber-ripple {
+      position: fixed;
+      border-radius: 9999px;
+      pointer-events: none;
+      transform: translate(-50%, -50%) scale(0);
+      background: radial-gradient(circle, rgba(6, 182, 212, 0.48) 0%, rgba(124, 58, 237, 0.22) 45%, transparent 72%);
+      animation: cyberRippleBurst 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      z-index: 9999;
+    }
+
+    @keyframes cyberRippleBurst {
+      to {
+        transform: translate(-50%, -50%) scale(1);
+        opacity: 0;
+      }
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #03050a;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #1e293b;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #06b6d4;
+    }
+  </style>
+</head>
+
+<body class="cyber-grid-bg min-h-[100dvh] relative selection:bg-cyan-500 selection:text-slate-950">
+
+  <!-- =====================================================================
+       AMBIENT 60FPS NEURAL CANVAS, CINEMATIC GLOWS & PORTRAIT WATERMARK
+       ===================================================================== -->
+  <div class="fixed inset-0 pointer-events-none overflow-hidden z-0" aria-hidden="true">
+    <!-- Interactive AI Neural Particle & Matrix Canvas -->
+    <canvas id="neural-bg-canvas" class="w-full h-full block opacity-90"></canvas>
+
+    <!-- Cinematic Electric Blue & Violet Lighting Orbs -->
+    <div class="absolute -top-36 left-1/2 -translate-x-1/2 w-[92vw] max-w-[760px] h-[400px] rounded-full bg-blue-600/20 blur-[140px] animate-pulse-aura"></div>
+    <div class="absolute top-1/3 -right-24 w-[70vw] max-w-[520px] h-[480px] rounded-full bg-violet-600/18 blur-[135px] animate-float-slow"></div>
+    <div class="absolute bottom-0 -left-24 w-[65vw] max-w-[440px] h-[400px] rounded-full bg-cyan-500/14 blur-[125px] animate-float-reverse"></div>
+
+    <!-- RIGHT SIDE: CINEMATIC AI PORTRAIT WATERMARK (EASILY REPLACEABLE VIA CONFIG) -->
+    <div id="portrait-watermark-wrapper" class="portrait-watermark-mask absolute top-2 sm:top-4 -right-14 sm:-right-6 lg:right-2 xl:right-8 w-[330px] sm:w-[460px] lg:w-[600px] xl:w-[660px] opacity-[0.22] sm:opacity-[0.26] transition-transform duration-300 ease-out will-change-transform">
+      <!-- Container populated with custom photo if provided in PERSONAL_CONFIG.portraitUrl, otherwise renders bespoke cinematic programmer portrait artwork -->
+      <div id="portrait-artwork-slot" class="w-full h-auto"></div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       MAIN CONTENT CONTAINER (INSTANT LOAD — NO BLOCKING SPLASH SCREEN)
+       ===================================================================== -->
+  <main class="relative z-10 flex flex-col items-center w-full">
+
+    <!-- ===================================================================
+         SECTION 1: ASYMMETRICAL HERO SECTION
+         =================================================================== -->
+    <section class="min-h-[100dvh] w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 sm:pt-9 pb-10 flex flex-col justify-between">
+      
+      <!-- TOP CENTER: F/S MONOGRAM LOGO + BILINGUAL PERSONAL NAME -->
+      <header class="w-full flex flex-col items-center text-center instant-reveal" style="animation-delay: 0ms;">
+        
+        <!-- Custom Animated F/S Monogram Emblem -->
+        <div class="relative group mb-4 cursor-pointer" id="fs-monogram-badge">
+          <!-- Outer Ambient Cyan/Violet Aura -->
+          <div class="absolute -inset-4 rounded-3xl bg-gradient-to-tr from-cyan-500/35 via-blue-600/25 to-violet-600/35 blur-xl opacity-85 group-hover:opacity-100 transition-opacity duration-500 animate-pulse-aura"></div>
+          
+          <!-- Glass Emblem Frame -->
+          <div class="relative w-22 h-22 sm:w-26 sm:h-26 rounded-3xl glass-surface holo-border flex items-center justify-center shadow-2xl overflow-hidden transition-transform duration-500 group-hover:scale-105 group-active:scale-95">
+            <!-- Metallic Light Sweep -->
+            <div class="absolute inset-0 bg-gradient-to-r from-transparent via-cyan-200/20 to-transparent animate-sheen-sweep pointer-events-none"></div>
+
+            <!-- Counter-Rotating Cyber Rings -->
+            <svg class="absolute inset-1.5 w-[calc(100%-12px)] h-[calc(100%-12px)] animate-spin-slow opacity-60" viewBox="0 0 100 100" fill="none">
+              <circle cx="50" cy="50" r="46" stroke="url(#fsRingGrad)" stroke-width="1.3" stroke-dasharray="14 6 3 6"/>
+              <defs>
+                <linearGradient id="fsRingGrad" x1="0" y1="0" x2="100" y2="100">
+                  <stop offset="0%" stop-color="#06b6d4"/>
+                  <stop offset="50%" stop-color="#3b82f6"/>
+                  <stop offset="100%" stop-color="#a855f7"/>
+                </linearGradient>
+              </defs>
+            </svg>
+            <svg class="absolute inset-3 w-[calc(100%-24px)] h-[calc(100%-24px)] animate-spin-reverse opacity-40" viewBox="0 0 100 100" fill="none">
+              <circle cx="50" cy="50" r="44" stroke="#38bdf8" stroke-width="1" stroke-dasharray="4 9"/>
+            </svg>
+
+            <!-- Bespoke Interlocking F / S Monogram SVG -->
+            <svg class="w-14 h-14 sm:w-16 sm:h-16 relative z-10 drop-shadow-[0_0_16px_rgba(6,182,212,0.65)]" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="monogramCyanBlue" x1="16" y1="14" x2="64" y2="66" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#ffffff"/>
+                  <stop offset="48%" stop-color="#38bdf8"/>
+                  <stop offset="100%" stop-color="#2563eb"/>
+                </linearGradient>
+                <linearGradient id="monogramViolet" x1="20" y1="20" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#22d3ee"/>
+                  <stop offset="100%" stop-color="#8b5cf6"/>
+                </linearGradient>
+              </defs>
+
+              <!-- Hexagonal AI Core Frame -->
+              <path d="M40 8 L67 23.5 V56.5 L40 72 L13 56.5 V23.5 L40 8 Z" stroke="url(#monogramViolet)" stroke-width="1.8" fill="rgba(8,13,26,0.75)"/>
+
+              <!-- Geometric 'F' Pillar & Upper Bars -->
+              <path d="M27 23 H52 L48 29 H33.5 V37 H46 L42.5 43 H33.5 V57 H27 V23 Z" fill="url(#monogramCyanBlue)"/>
+
+              <!-- Interlocking Futuristic 'S' Energy Ribbon -->
+              <path d="M53 31 C45 31 41 34.5 41 39 C41 44.5 53 43.5 53 50 C53 54.5 48.5 57 40 57 H37" stroke="url(#monogramViolet)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+
+              <!-- Pulsing Neural Node -->
+              <circle cx="53" cy="26" r="2.6" fill="#22d3ee" class="animate-pulse"/>
+              <circle cx="27" cy="57" r="2.2" fill="#a855f7"/>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Identity Pill Badge -->
+        <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white/[0.04] border border-cyan-400/20 mb-3 backdrop-blur-md">
+          <span class="relative flex h-2 w-2">
+            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyan-400 opacity-75"></span>
+            <span class="relative inline-flex rounded-full h-2 w-2 bg-cyan-400"></span>
+          </span>
+          <span class="font-mono text-[11px] sm:text-xs text-cyan-300/95 tracking-wider uppercase">
+            Digital Innovator &amp; AI Explorer
+          </span>
+        </div>
+
+        <!-- Primary Name (English) & Arabic Name -->
+        <h1 id="hero-name-en" class="fluid-name-en font-black font-outfit tracking-tight text-cyber-title">
+          Farid Sabry
+        </h1>
+        <p id="hero-name-ar" dir="rtl" class="fluid-name-ar font-extrabold font-cairo text-slate-200/95 mt-0.5 tracking-wide">
+          فريد صبري
+        </p>
+      </header>
+
+      <!-- MIDDLE ASYMMETRICAL STAGE: LEFT CODE/AI COMPOSITION + CENTER IDENTITY -->
+      <div class="my-auto py-6 sm:py-8 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-6 items-center">
+        
+        <!-- LEFT SIDE: FLOATING PYTHON / AI NEURAL CODE VISUALIZATION (5 Cols on Desktop) -->
+        <div class="lg:col-span-5 flex items-center justify-center order-2 lg:order-1 instant-reveal" style="animation-delay: 120ms;">
+          <div class="relative w-full max-w-[320px] sm:max-w-[380px] aspect-square flex items-center justify-center">
+            
+            <!-- Orbital Cyber Rings -->
+            <div class="absolute inset-2 rounded-full border border-cyan-500/25 animate-spin-slow"></div>
+            <div class="absolute inset-8 rounded-full border border-dashed border-violet-400/25 animate-spin-reverse"></div>
+            <div class="absolute w-44 h-44 sm:w-52 sm:h-52 rounded-full bg-blue-600/25 blur-3xl animate-pulse-aura"></div>
+
+            <!-- Floating Holographic AI & Python IDE Card -->
+            <div class="relative w-64 sm:w-72 rounded-3xl glass-surface holo-border p-4 shadow-[0_25px_60px_-15px_rgba(0,0,0,0.92)] animate-float-slow overflow-hidden">
+              <!-- Scanning Laser Beam -->
+              <div class="absolute inset-x-0 h-14 bg-gradient-to-b from-transparent via-cyan-400/20 to-transparent pointer-events-none animate-scan-beam"></div>
+
+              <!-- Terminal Window Top Bar -->
+              <div class="flex items-center justify-between mb-3 pb-2 border-b border-white/10">
+                <div class="flex items-center gap-1.5">
+                  <span class="w-2.5 h-2.5 rounded-full bg-rose-500/80"></span>
+                  <span class="w-2.5 h-2.5 rounded-full bg-amber-400/80"></span>
+                  <span class="w-2.5 h-2.5 rounded-full bg-emerald-400/80"></span>
+                </div>
+                <span class="font-mono text-[10px] text-cyan-300/90 tracking-wider">farid_ai_core.py</span>
+                <span class="w-2 h-2 rounded-full bg-cyan-400 shadow-[0_0_8px_#22d3ee] animate-pulse"></span>
+              </div>
+
+              <!-- Interactive Neural Network & Code Graphic -->
+              <div class="rounded-2xl bg-[#040711]/85 border border-white/10 p-3 mb-3 font-mono text-[11px] leading-relaxed text-left">
+                <div class="text-slate-400"><span class="text-violet-400">import</span> torch, future_ai</div>
+                <div class="mt-1"><span class="text-cyan-400">class</span> <span class="text-blue-300 font-semibold">FaridSabry</span>:</div>
+                <div class="pl-3 text-slate-300">focus = [<span class="text-emerald-300">"Python"</span>, <span class="text-emerald-300">"AI"</span>]</div>
+                <div class="pl-3 text-slate-300"><span class="text-violet-400">def</span> <span class="text-cyan-300">innovate</span>(self):</div>
+                <div class="pl-6 text-blue-300">return <span class="text-amber-300">"Future_Built"</span></div>
+
+                <!-- Mini Animated Neural Topology SVG -->
+                <svg viewBox="0 0 220 68" class="w-full h-auto mt-2.5 pt-2 border-t border-white/10" fill="none">
+                  <!-- Synaptic Paths -->
+                  <path d="M22 16 L85 34 L148 16 L198 34" stroke="rgba(56,189,248,0.35)" stroke-width="1.2"/>
+                  <path d="M22 52 L85 34 L148 52 L198 34" stroke="rgba(168,85,247,0.35)" stroke-width="1.2"/>
+                  <path d="M22 16 L85 34 L148 52 L198 34" stroke="#22d3ee" stroke-width="1.8" class="energy-trace"/>
+                  <path d="M22 52 L85 34 L148 16 L198 34" stroke="#a855f7" stroke-width="1.8" class="energy-trace"/>
+
+                  <!-- Input Layer Nodes -->
+                  <circle cx="22" cy="16" r="4" fill="#06b6d4"/>
+                  <circle cx="22" cy="52" r="4" fill="#3b82f6"/>
+                  <!-- Hidden Core Node -->
+                  <circle cx="85" cy="34" r="6" fill="#080d1a" stroke="#22d3ee" stroke-width="2"/>
+                  <circle cx="85" cy="34" r="2.5" fill="#22d3ee" class="animate-ping"/>
+                  <!-- Deep Layer Nodes -->
+                  <circle cx="148" cy="16" r="4.5" fill="#8b5cf6"/>
+                  <circle cx="148" cy="52" r="4.5" fill="#06b6d4"/>
+                  <!-- Output Node -->
+                  <circle cx="198" cy="34" r="5.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+                </svg>
+              </div>
+
+              <!-- Bottom Telemetry Status -->
+              <div class="flex items-center justify-between text-[10px] font-mono text-slate-400 px-1">
+                <span>NEURAL_ENGINE: <span class="text-emerald-400">ACTIVE</span></span>
+                <span class="text-cyan-300">v2.0.26</span>
+              </div>
+            </div>
+
+            <!-- Floating Skill Pill: Top Right -->
+            <div class="absolute top-3 right-0 sm:-right-2 glass-surface px-3 py-2 rounded-2xl border border-cyan-400/35 flex items-center gap-2 shadow-xl animate-float-reverse">
+              <div class="w-7 h-7 rounded-lg bg-cyan-500/20 flex items-center justify-center text-cyan-300 font-mono text-xs font-bold">
+                PY
+              </div>
+              <div>
+                <div class="text-[11px] font-bold text-white leading-none">Python &amp; AI</div>
+                <div class="text-[9px] text-slate-400 font-mono mt-0.5">Deep Learning</div>
+              </div>
+            </div>
+
+            <!-- Floating Skill Pill: Bottom Left -->
+            <div class="absolute bottom-3 left-0 sm:-left-2 glass-surface px-3 py-2 rounded-2xl border border-violet-400/35 flex items-center gap-2 shadow-xl animate-float-slow">
+              <div class="w-7 h-7 rounded-lg bg-violet-500/20 flex items-center justify-center text-violet-300">
+                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+                </svg>
+              </div>
+              <div>
+                <div class="text-[11px] font-bold text-white leading-none">Problem Solver</div>
+                <div class="text-[9px] text-slate-400 font-mono mt-0.5">Creative Logic</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- CENTER / MAIN FOCAL IDENTITY & TAGLINE (7 Cols on Desktop) -->
+        <div class="lg:col-span-7 flex flex-col items-center lg:items-start text-center lg:text-left order-1 lg:order-2 instant-reveal" style="animation-delay: 60ms;">
+          
+          <!-- Subtle Tech Accent Divider -->
+          <div class="flex items-center gap-3 mb-3.5">
+            <span class="h-[2px] w-10 bg-gradient-to-r from-cyan-400 to-transparent rounded-full"></span>
+            <span class="font-mono text-[11px] uppercase tracking-[0.22em] text-cyan-300/90 font-semibold">
+              PERSONAL DIGITAL IDENTITY
+            </span>
+            <span class="h-[2px] w-10 bg-gradient-to-l from-violet-500 to-transparent rounded-full lg:hidden"></span>
+          </div>
+
+          <!-- Core Tagline -->
+          <h2 id="hero-tagline" class="fluid-tagline font-extrabold font-outfit text-white mb-3.5 tracking-tight">
+            Building Ideas. <span class="text-electric-accent">Exploring Technology.</span> Creating the Future.
+          </h2>
+
+          <!-- Core Pillars Sub-Line -->
+          <div id="hero-pillars" class="font-mono text-xs sm:text-sm md:text-base font-semibold text-cyan-300/95 tracking-wide mb-5 px-4 py-2 rounded-xl bg-white/[0.035] border border-white/10 backdrop-blur-md">
+            Programming <span class="text-violet-400 mx-1.5">|</span> Artificial Intelligence <span class="text-violet-400 mx-1.5">|</span> Technology
+          </div>
+
+          <!-- Concise Personal Bio Narrative -->
+          <p class="text-slate-300/90 font-outfit text-sm sm:text-base md:text-lg max-w-xl leading-relaxed mb-6">
+            Passionate about turning complex problems into elegant digital solutions through <span class="text-white font-semibold">Python development</span>, <span class="text-cyan-300 font-semibold">Artificial Intelligence</span>, and continuous technological exploration.
+          </p>
+
+          <!-- Subtle Interest Tags (Integrated Naturally) -->
+          <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2 mb-7">
+            <span class="px-3 py-1.5 rounded-xl bg-white/[0.04] hover:bg-cyan-500/10 border border-white/10 hover:border-cyan-400/40 text-xs text-slate-200 font-mono transition-colors">
+              #Python_Dev
+            </span>
+            <span class="px-3 py-1.5 rounded-xl bg-white/[0.04] hover:bg-blue-500/10 border border-white/10 hover:border-blue-400/40 text-xs text-slate-200 font-mono transition-colors">
+              #Artificial_Intelligence
+            </span>
+            <span class="px-3 py-1.5 rounded-xl bg-white/[0.04] hover:bg-violet-500/10 border border-white/10 hover:border-violet-400/40 text-xs text-slate-200 font-mono transition-colors">
+              #Digital_Innovation
+            </span>
+            <span class="px-3 py-1.5 rounded-xl bg-white/[0.04] hover:bg-cyan-500/10 border border-white/10 hover:border-cyan-400/40 text-xs text-slate-200 font-mono transition-colors">
+              #Continuous_Learning
+            </span>
+          </div>
+
+          <!-- Primary CTA to Social Profiles -->
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-center lg:justify-start gap-3.5 w-full sm:w-auto">
+            <a href="#connect" class="group relative overflow-hidden inline-flex items-center justify-center gap-3 px-7 py-3.5 rounded-2xl bg-gradient-to-r from-blue-600 via-indigo-600 to-violet-600 hover:from-cyan-500 hover:via-blue-600 hover:to-violet-600 text-white font-bold text-sm sm:text-base shadow-[0_12px_32px_-6px_rgba(37,99,235,0.6)] hover:shadow-[0_16px_40px_-4px_rgba(6,182,212,0.75)] transition-all duration-300 hover:-translate-y-0.5 active:scale-95">
+              <span>Connect &amp; Explore Profiles</span>
+              <svg class="w-4 h-4 transform group-hover:translate-y-0.5 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+              </svg>
+            </a>
+
+            <button id="share-card-btn" type="button" class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-2xl glass-surface hover:border-cyan-400/50 text-slate-100 font-semibold text-sm sm:text-base transition-all duration-300 hover:-translate-y-0.5 active:scale-95">
+              <svg class="w-4 h-4 text-cyan-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z" />
+              </svg>
+              <span>Share Identity Card</span>
+            </button>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Subtle Scroll Indicator -->
+      <div class="flex justify-center pt-2 instant-reveal" style="animation-delay: 180ms;">
+        <a href="#connect" aria-label="Scroll to social links" class="flex flex-col items-center gap-1.5 text-slate-400 hover:text-cyan-300 transition-colors">
+          <span class="font-mono text-[11px] uppercase tracking-widest">Social Ecosystem</span>
+          <div class="w-5 h-8 rounded-full border border-white/20 flex justify-center pt-1.5">
+            <span class="w-1 h-2 rounded-full bg-cyan-400 animate-bounce"></span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECTION 2: SOCIAL MEDIA NAVIGATION STACK (8 MAGNETIC GLASS TABS)
+         =================================================================== -->
+    <section id="connect" class="w-full max-w-[580px] mx-auto px-4 sm:px-6 pt-8 pb-16">
+      
+      <!-- Section Header -->
+      <div class="text-center mb-8">
+        <span class="inline-block px-3.5 py-1 rounded-full bg-cyan-500/10 border border-cyan-400/25 text-cyan-300 font-mono text-xs font-semibold mb-2.5">
+          ONE LINK • ALL PLATFORMS
+        </span>
+        <h3 class="text-2xl sm:text-3xl font-extrabold font-outfit text-white tracking-tight">
+          Connect With Farid Sabry
+        </h3>
+        <p class="text-slate-400 text-xs sm:text-sm font-outfit mt-1">
+          Follow my journey in programming, AI experiments, and digital creations
+        </p>
+      </div>
+
+      <!-- Vertically Stacked Interactive Social Media Tabs -->
+      <div id="social-tabs-list" class="flex flex-col gap-3.5">
+        <!-- Dynamically rendered from PERSONAL_CONFIG -->
+      </div>
+
+    </section>
+
+    <!-- ===================================================================
+         MINIMAL PERSONAL FOOTER
+         =================================================================== -->
+    <footer class="w-full border-t border-white/[0.06] py-7 px-4 text-center">
+      <div class="max-w-xl mx-auto flex flex-col items-center gap-1.5">
+        <p class="text-xs sm:text-sm text-slate-300 font-outfit font-semibold">
+          Farid Sabry <span class="text-cyan-400 mx-1.5">•</span> <span class="font-cairo">فريد صبري</span>
+        </p>
+        <p class="text-[11px] font-mono text-slate-500">
+          © <span id="current-year">2026</span> All Rights Reserved. Crafted with Code &amp; Curiosity.
+        </p>
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- Floating Toast Feedback -->
+  <div id="toast-banner" role="status" aria-live="polite" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 px-5 py-3 rounded-2xl glass-surface border border-cyan-400/45 text-white text-xs sm:text-sm font-outfit font-semibold shadow-2xl flex items-center gap-2.5 opacity-0 pointer-events-none translate-y-4 transition-all duration-300">
+    <span class="w-2.5 h-2.5 rounded-full bg-cyan-400 animate-ping"></span>
+    <span id="toast-text">Identity link copied to clipboard!</span>
+  </div>
+
+  <!-- =====================================================================
+       EDITABLE CONFIGURATION, PORTRAIT ENGINE & 60FPS NEURAL CANVAS
+       ===================================================================== -->
+  <script>
+    /**
+     * =========================================================================
+     * EDITABLE PERSONAL BRANDING CONFIGURATION
+     * Replace URLs, text, or portraitUrl below anytime to customize the site.
+     * =========================================================================
+     */
+    const PERSONAL_CONFIG = {
+      nameEn: "Farid Sabry",
+      nameAr: "فريد صبري",
+      tagline: "Building Ideas. Exploring Technology. Creating the Future.",
+      pillars: "Programming | Artificial Intelligence | Technology",
+
+      /**
+       * PORTRAIT CONFIGURATION:
+       * Leave `portraitUrl` empty ("") to use the built-in cinematic AI-styled
+       * programmer silhouette & rim-lit digital portrait artwork.
+       * To use your real photo later, simply paste the image path or URL here:
+       * Example: portraitUrl: "assets/farid-portrait.jpg"
+       */
+      portraitUrl: "",
+
+      /**
+       * SOCIAL MEDIA PROFILES (Editable URLs — All open in a new tab)
+       */
+      socials: [
+        {
+          id: "facebook",
+          name: "Facebook",
+          handle: "Follow updates & tech posts",
+          url: "https://www.facebook.com/share/1A1ThrMLPy/?mibextid=wwXIfr",
+          accent: "#1877F2",
+          iconSvg: `<svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg>`
+        },
+        {
+          id: "instagram",
+          name: "Instagram",
+          handle: "Behind the scenes & visual stories",
+          url: "https://www.instagram.com/f3r1d22?hvrq=ZmxzdzRsZ2ljaWdx&utm_source=qr",
+          accent: "#E4405F",
+          iconSvg: `<svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>`
+        },
+        {
+          id: "linkedin",
+          name: "LinkedIn",
+          handle: "Professional network & career milestones",
+          url: "https://www.linkedin.com/in/farid-sabry-7636a2318?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
+          accent: "#0A66C2",
+          iconSvg: `<svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>`
+        },
+        {
+          id: "tiktok",
+          name: "TikTok",
+          handle: "Short-form tech tips & coding clips",
+          url: "https://www.tiktok.com/@nexa_academy_1?_r=1&_t=ZS-9CCQfk6IJMY",
+          accent: "#22d3ee",
+          iconSvg: `<svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>`
+        },
+        {
+          id: "youtube",
+          name: "YouTube",
+          handle: "In-depth tutorials, AI demos & builds",
+          url: "https://youtube.com/@f3r1d_s3bry?si=U5ge8AkLIuCRSXsS",
+          accent: "#FF0000",
+          iconSvg: `<svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>`
+        },
+        {
+          id: "whatsapp",
+          name: "WhatsApp",
+          handle: "Direct message & project inquiries",
+          url: "https://wa.me/201018672132",
+          accent: "#25D366",
+          iconSvg: `<svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zM12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2.546 20.2c-.151.512.323.986.835.835l3.032-.892A9.956 9.956 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2z"/></svg>`
+        },
+        {
+          id: "github",
+          name: "GitHub",
+          handle: "Open-source repositories, Python & AI code",
+          url: "https://github.com/FaridSabry",
+          accent: "#a855f7",
+          iconSvg: `<svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>`
+        },
+        {
+          id: "website",
+          name: "Personal Website",
+          handle: "Full digital portfolio, articles & labs",
+          url: "https://error84532.github.io/Farid-Sabry/",
+          accent: "#06b6d4",
+          iconSvg: `<svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9" /></svg>`
+        }
+      ]
+    };
+
+    /**
+     * =========================================================================
+     * RENDER CINEMATIC AI PORTRAIT WATERMARK (CUSTOM PHOTO OR BUILT-IN ARTWORK)
+     * =========================================================================
+     */
+    function renderPortraitWatermark() {
+      const slot = document.getElementById("portrait-artwork-slot");
+      if (!slot) return;
+
+      if (PERSONAL_CONFIG.portraitUrl && PERSONAL_CONFIG.portraitUrl.trim() !== "") {
+        slot.innerHTML = `
+          <img
+            src="${PERSONAL_CONFIG.portraitUrl}"
+            alt="${PERSONAL_CONFIG.nameEn} Cinematic Portrait"
+            class="w-full h-auto object-cover mix-blend-lighten filter contrast-125 brightness-95"
+            onerror="this.style.display='none'"
+          />
+        `;
+        return;
+      }
+
+      // Built-in Cinematic AI-Inspired Programmer Portrait Silhouette & Rim-Lit Vector Artwork
+      slot.innerHTML = `
+        <svg viewBox="0 0 640 760" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-auto">
+          <defs>
+            <linearGradient id="rimCyan" x1="120" y1="80" x2="500" y2="680" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.95"/>
+              <stop offset="48%" stop-color="#3b82f6" stop-opacity="0.75"/>
+              <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.2"/>
+            </linearGradient>
+            <linearGradient id="rimViolet" x1="520" y1="120" x2="180" y2="700" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#a855f7" stop-opacity="0.9"/>
+              <stop offset="55%" stop-color="#2563eb" stop-opacity="0.5"/>
+              <stop offset="100%" stop-color="#03050a" stop-opacity="0"/>
+            </linearGradient>
+            <linearGradient id="torsoFill" x1="320" y1="120" x2="320" y2="740" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#1e293b" stop-opacity="0.65"/>
+              <stop offset="55%" stop-color="#0f172a" stop-opacity="0.45"/>
+              <stop offset="100%" stop-color="#03050a" stop-opacity="0"/>
+            </linearGradient>
+            <pattern id="aiGridPattern" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+              <circle cx="2" cy="2" r="1" fill="#38bdf8" fill-opacity="0.35"/>
+            </pattern>
+          </defs>
+
+          <!-- Background Cyber Halo & AI Matrix -->
+          <circle cx="345" cy="295" r="235" stroke="url(#rimCyan)" stroke-width="1.4" stroke-dasharray="10 8" opacity="0.55"/>
+          <circle cx="345" cy="295" r="195" stroke="url(#rimViolet)" stroke-width="1.2" opacity="0.5"/>
+          <rect x="110" y="70" width="470" height="620" rx="40" fill="url(#aiGridPattern)" opacity="0.35"/>
+
+          <!-- Stylized Cinematic Young Male Programmer Silhouette (3/4 Profile) -->
+          <!-- Shoulders & Modern Tech Hoodie / Blazer Silhouette -->
+          <path d="M115 720 C130 575 185 505 268 475 L302 455 H388 L422 475 C505 505 555 575 570 720 Z" fill="url(#torsoFill)" stroke="url(#rimCyan)" stroke-width="2.2"/>
+          
+          <!-- Collar & Futuristic Tech Lapel Lines -->
+          <path d="M268 475 L345 565 L422 475" stroke="url(#rimViolet)" stroke-width="2"/>
+          <path d="M345 565 V710" stroke="url(#rimCyan)" stroke-width="1.5" stroke-dasharray="6 6"/>
+
+          <!-- Neck -->
+          <path d="M304 388 V462 C304 478 386 478 386 462 V388" fill="url(#torsoFill)" stroke="url(#rimCyan)" stroke-width="1.8"/>
+
+          <!-- Sculpted Head & Modern Hairline Silhouette -->
+          <path d="M262 265 C262 182 302 142 352 142 C406 142 438 184 434 256 C432 292 426 332 406 364 C388 392 365 406 342 406 C316 406 292 390 276 360 C264 336 262 298 262 265 Z" fill="url(#torsoFill)" stroke="url(#rimCyan)" stroke-width="2.4"/>
+
+          <!-- Modern Tapered Hair Contour -->
+          <path d="M258 258 C252 205 274 146 335 132 C384 120 436 144 446 196 C452 224 444 252 435 268 C432 224 414 192 374 186 C334 180 294 198 274 236 C268 246 263 254 258 258 Z" fill="rgba(56,189,248,0.16)" stroke="url(#rimViolet)" stroke-width="2"/>
+
+          <!-- Minimalist Smart-Glasses / AR Rim Accent -->
+          <path d="M278 266 H330 L340 272 L350 266 H408" stroke="#22d3ee" stroke-width="2" stroke-linecap="round"/>
+          <rect x="282" y="256" width="46" height="24" rx="7" stroke="#38bdf8" stroke-width="1.6" fill="rgba(6,182,212,0.08)"/>
+          <rect x="354" y="256" width="48" height="24" rx="7" stroke="#a855f7" stroke-width="1.6" fill="rgba(168,85,247,0.08)"/>
+
+          <!-- Neural Circuit Connections Merging into Portrait -->
+          <path d="M135 240 H215 L245 270 H262" stroke="#22d3ee" stroke-width="1.6"/>
+          <path d="M135 240 H215 L245 270 H262" stroke="#ffffff" stroke-width="2.5" class="energy-trace"/>
+          <circle cx="135" cy="240" r="4.5" fill="#22d3ee"/>
+
+          <path d="M545 330 H475 L445 300 H426" stroke="#a855f7" stroke-width="1.6"/>
+          <path d="M545 330 H475 L445 300 H426" stroke="#22d3ee" stroke-width="2.5" class="energy-trace"/>
+          <circle cx="545" cy="330" r="4.5" fill="#a855f7"/>
+
+          <!-- Floating Binary / AI Telemetry Markers -->
+          <text x="145" y="226" fill="#38bdf8" font-family="JetBrains Mono, monospace" font-size="11" opacity="0.75">01000110 01010011</text>
+          <text x="455" y="318" fill="#c4b5fd" font-family="JetBrains Mono, monospace" font-size="11" opacity="0.75">AI::VISION_SYNC</text>
+        </svg>
+      `;
+    }
+
+    /**
+     * =========================================================================
+     * 60FPS INTERACTIVE AI NEURAL CONSTELLATION CANVAS
+     * =========================================================================
+     */
+    function initNeuralCanvas() {
+      const canvas = document.getElementById("neural-bg-canvas");
+      if (!canvas) return;
+      const ctx = canvas.getContext("2d");
+
+      let width = 0;
+      let height = 0;
+      let nodes = [];
+      const pointer = { x: -9999, y: -9999, active: false };
+
+      function resize() {
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        width = window.innerWidth;
+        height = window.innerHeight;
+        canvas.width = width * dpr;
+        canvas.height = height * dpr;
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+        // Adaptive node density for smooth 60fps across mobile & desktop
+        const count = width < 640 ? 30 : width < 1024 ? 50 : 72;
+        nodes = Array.from({ length: count }, () => ({
+          x: Math.random() * width,
+          y: Math.random() * height,
+          vx: (Math.random() - 0.5) * 0.5,
+          vy: (Math.random() - 0.5) * 0.5,
+          r: Math.random() * 1.8 + 1,
+          hueType: Math.random(), // cyan, electric blue, or violet
+          phase: Math.random() * Math.PI * 2,
+        }));
+      }
+
+      window.addEventListener("resize", resize, { passive: true });
+      resize();
+
+      const setPointer = (x, y) => {
+        pointer.x = x;
+        pointer.y = y;
+        pointer.active = true;
+      };
+
+      window.addEventListener("mousemove", (e) => setPointer(e.clientX, e.clientY), { passive: true });
+      window.addEventListener("touchmove", (e) => {
+        if (e.touches && e.touches[0]) {
+          setPointer(e.touches[0].clientX, e.touches[0].clientY);
+        }
+      }, { passive: true });
+      window.addEventListener("mouseleave", () => { pointer.active = false; });
+      window.addEventListener("touchend", () => { pointer.active = false; });
+
+      let t = 0;
+      function renderLoop() {
+        t += 0.028;
+        ctx.clearRect(0, 0, width, height);
+
+        const maxLink = width < 640 ? 110 : 150;
+        const interactRadius = width < 640 ? 125 : 185;
+
+        for (let i = 0; i < nodes.length; i++) {
+          const n = nodes[i];
+          n.x += n.vx;
+          n.y += n.vy;
+
+          if (n.x < 0 || n.x > width) n.vx *= -1;
+          if (n.y < 0 || n.y > height) n.vy *= -1;
+
+          if (pointer.active) {
+            const dx = pointer.x - n.x;
+            const dy = pointer.y - n.y;
+            const dist = Math.hypot(dx, dy);
+            if (dist < interactRadius && dist > 1) {
+              const push = (interactRadius - dist) / interactRadius;
+              n.x -= (dx / dist) * push * 1.05;
+              n.y -= (dy / dist) * push * 1.05;
+            }
+          }
+
+          for (let j = i + 1; j < nodes.length; j++) {
+            const n2 = nodes[j];
+            const dx = n.x - n2.x;
+            const dy = n.y - n2.y;
+            const dist = Math.hypot(dx, dy);
+
+            if (dist < maxLink) {
+              const alpha = (1 - dist / maxLink) * 0.25;
+              ctx.beginPath();
+              ctx.moveTo(n.x, n.y);
+              ctx.lineTo(n2.x, n2.y);
+              ctx.strokeStyle = n.hueType < 0.45
+                ? `rgba(6, 182, 212, ${alpha})`
+                : n.hueType < 0.8
+                  ? `rgba(59, 130, 246, ${alpha})`
+                  : `rgba(139, 92, 246, ${alpha})`;
+              ctx.lineWidth = 0.85;
+              ctx.stroke();
+            }
+          }
+
+          if (pointer.active) {
+            const dx = pointer.x - n.x;
+            const dy = pointer.y - n.y;
+            const dist = Math.hypot(dx, dy);
+            if (dist < interactRadius) {
+              const alpha = (1 - dist / interactRadius) * 0.5;
+              ctx.beginPath();
+              ctx.moveTo(n.x, n.y);
+              ctx.lineTo(pointer.x, pointer.y);
+              ctx.strokeStyle = `rgba(34, 211, 238, ${alpha})`;
+              ctx.lineWidth = 1.1;
+              ctx.stroke();
+            }
+          }
+
+          const pulse = 1 + Math.sin(t + n.phase) * 0.3;
+          ctx.beginPath();
+          ctx.arc(n.x, n.y, n.r * pulse, 0, Math.PI * 2);
+          ctx.fillStyle = n.hueType < 0.5
+            ? "rgba(34, 211, 238, 0.78)"
+            : "rgba(168, 85, 247, 0.72)";
+          ctx.fill();
+        }
+
+        requestAnimationFrame(renderLoop);
+      }
+
+      requestAnimationFrame(renderLoop);
+    }
+
+    /**
+     * =========================================================================
+     * INITIALIZE PERSONAL BRANDING EXPERIENCE IMMEDIATELY
+     * =========================================================================
+     */
+    document.addEventListener("DOMContentLoaded", () => {
+      initNeuralCanvas();
+      renderPortraitWatermark();
+
+      // 1. Hydrate Personal Info from PERSONAL_CONFIG
+      document.getElementById("hero-name-en").textContent = PERSONAL_CONFIG.nameEn;
+      document.getElementById("hero-name-ar").textContent = PERSONAL_CONFIG.nameAr;
+      document.getElementById("current-year").textContent = new Date().getFullYear();
+
+      // 2. Render 8 Social Media Navigation Cards
+      const listEl = document.getElementById("social-tabs-list");
+      listEl.innerHTML = PERSONAL_CONFIG.socials.map((item, idx) => `
+        <a
+          href="${item.url}"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-card group rounded-2xl p-4 sm:p-4.5 flex items-center justify-between gap-4 instant-reveal"
+          style="animation-delay: ${100 + idx * 45}ms;"
+          aria-label="${item.name} - ${PERSONAL_CONFIG.nameEn}"
+        >
+          <!-- Left Side: Official Icon + Platform Name & Subtitle -->
+          <div class="flex items-center gap-3.5 sm:gap-4 min-w-0 relative z-10">
+            <div
+              class="w-12 h-12 rounded-xl bg-white/[0.04] border border-white/10 flex items-center justify-center shrink-0 transition-all duration-300 group-hover:scale-110 group-hover:-rotate-3 group-hover:border-cyan-400/50"
+              style="color: ${item.accent}; box-shadow: inset 0 0 18px ${item.accent}24;"
+            >
+              ${item.iconSvg}
+            </div>
+
+            <div class="text-left truncate">
+              <div class="flex items-center gap-2">
+                <span class="text-base sm:text-lg font-bold font-outfit text-white group-hover:text-cyan-200 transition-colors">
+                  ${item.name}
+                </span>
+                <span class="w-1.5 h-1.5 rounded-full opacity-0 group-hover:opacity-100 transition-opacity" style="background-color: ${item.accent};"></span>
+              </div>
+              <p class="text-xs sm:text-[13px] font-outfit text-slate-400 group-hover:text-slate-200 truncate mt-0.5 transition-colors">
+                ${item.handle}
+              </p>
+            </div>
+          </div>
+
+          <!-- Right Side: Animated Directional Arrow -->
+          <div class="w-9 h-9 rounded-xl bg-white/[0.04] group-hover:bg-cyan-500/20 border border-white/10 group-hover:border-cyan-400/50 flex items-center justify-center shrink-0 text-slate-400 group-hover:text-cyan-300 transition-all duration-300 relative z-10">
+            <svg class="w-4 h-4 transform group-hover:translate-x-1 transition-transform duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+            </svg>
+          </div>
+        </a>
+      `).join("");
+
+      // 3. Magnetic 3D Tilt & Cursor/Touch Spotlight on Social Cards
+      document.querySelectorAll(".social-card").forEach((card) => {
+        const updateSpotlight = (clientX, clientY) => {
+          const rect = card.getBoundingClientRect();
+          const x = clientX - rect.left;
+          const y = clientY - rect.top;
+          card.style.setProperty("--mouse-x", `${x}px`);
+          card.style.setProperty("--mouse-y", `${y}px`);
+
+          if (window.innerWidth >= 768) {
+            const rotateY = ((x / rect.width) - 0.5) * 6;
+            const rotateX = ((y / rect.height) - 0.5) * -6;
+            card.style.transform = `perspective(900px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-3px)`;
+          }
+        };
+
+        card.addEventListener("mousemove", (e) => updateSpotlight(e.clientX, e.clientY));
+        card.addEventListener("touchstart", (e) => {
+          if (e.touches && e.touches[0]) {
+            updateSpotlight(e.touches[0].clientX, e.touches[0].clientY);
+          }
+        }, { passive: true });
+        card.addEventListener("mouseleave", () => {
+          card.style.transform = "";
+        });
+      });
+
+      // 4. Interactive Cyber Ripple Burst on Tap / Click
+      document.addEventListener("pointerdown", (e) => {
+        const ripple = document.createElement("span");
+        ripple.className = "cyber-ripple";
+        const size = 96;
+        ripple.style.width = `${size}px`;
+        ripple.style.height = `${size}px`;
+        ripple.style.left = `${e.clientX}px`;
+        ripple.style.top = `${e.clientY}px`;
+        document.body.appendChild(ripple);
+        ripple.addEventListener("animationend", () => ripple.remove());
+      }, { passive: true });
+
+      // 5. Share Identity Card Button (Cross-Device Clipboard + Toast)
+      const shareBtn = document.getElementById("share-card-btn");
+      const toastBanner = document.getElementById("toast-banner");
+      let toastTimer;
+
+      function triggerToast(message) {
+        document.getElementById("toast-text").textContent = message;
+        toastBanner.classList.remove("opacity-0", "translate-y-4", "pointer-events-none");
+        toastBanner.classList.add("opacity-100", "translate-y-0");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toastBanner.classList.add("opacity-0", "translate-y-4", "pointer-events-none");
+          toastBanner.classList.remove("opacity-100", "translate-y-0");
+        }, 2600);
+      }
+
+      shareBtn.addEventListener("click", () => {
+        const pageUrl = window.location.href;
+        const tempInput = document.createElement("textarea");
+        tempInput.value = pageUrl;
+        tempInput.style.position = "fixed";
+        tempInput.style.opacity = "0";
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        try {
+          document.execCommand("copy");
+          triggerToast("Farid Sabry's digital card link copied!");
+        } catch (err) {
+          triggerToast("Ready to share Farid Sabry's profile!");
+        }
+        document.body.removeChild(tempInput);
+      });
+
+      // 6. Subtle Scroll Parallax on Right-Side Portrait Watermark
+      const portraitWrapper = document.getElementById("portrait-watermark-wrapper");
+      window.addEventListener("scroll", () => {
+        const y = window.scrollY;
+        if (portraitWrapper && y < 1100) {
+          portraitWrapper.style.transform = `translate3d(0, ${y * 0.13}px, 0)`;
+        }
+      }, { passive: true });
+    });
+  </script>
+</body>
+</html>
